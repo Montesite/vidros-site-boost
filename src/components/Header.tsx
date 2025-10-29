@@ -89,26 +89,26 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 pb-4 animate-fade-in">
-            <ul className="flex flex-col gap-4">
+          <div className="md:hidden mt-4 pb-4 animate-fade-in bg-gradient-to-b from-background to-secondary/20 rounded-xl border border-border shadow-lg">
+            <ul className="flex flex-col gap-2 p-4">
               {menuItems.map((item) => (
                 <li key={item.id}>
                   <button
                     onClick={() => scrollToSection(item.id)}
-                    className="text-foreground hover:text-primary font-medium transition-colors duration-300 w-full text-left py-2"
+                    className="text-foreground hover:text-primary font-medium transition-all duration-300 w-full text-left py-3 px-4 rounded-lg hover:bg-primary/10 border border-transparent hover:border-primary/20"
                   >
                     {item.label}
                   </button>
                 </li>
               ))}
-              <li>
+              <li className="mt-2 pt-2 border-t border-border/50">
                 <a
                   href="https://wa.me/5535999541495"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-accent text-accent-foreground px-6 py-2.5 rounded-lg font-semibold hover:opacity-90 transition-all duration-300 shadow-md inline-block w-full text-center"
+                  className="bg-accent text-accent-foreground px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-all duration-300 shadow-md inline-block w-full text-center"
                 >
-                  Contato
+                  Contato via WhatsApp
                 </a>
               </li>
             </ul>
