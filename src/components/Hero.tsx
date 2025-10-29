@@ -12,11 +12,11 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <div className="animate-fade-in">
-            <div className="inline-block bg-accent/20 backdrop-blur-sm rounded-2xl p-8 mb-8">
+            <div className="inline-block bg-white/90 backdrop-blur-sm rounded-2xl p-8 mb-8 border-4 border-accent/60 shadow-xl">
               <img 
                 src={logoHero} 
                 alt="RJ Vidros - Logo" 
-                className="w-64 md:w-80 mx-auto drop-shadow-2xl"
+                className="w-64 md:w-80 mx-auto drop-shadow-lg"
               />
             </div>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
