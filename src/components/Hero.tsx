@@ -1,4 +1,5 @@
 import { Package, Droplet, Award } from "lucide-react";
+import logoHero from "@/assets/logo-hero.png";
 
 const Hero = () => {
   return (
@@ -11,6 +12,11 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <div className="animate-fade-in">
+            <img 
+              src={logoHero} 
+              alt="RJ Vidros - Logo" 
+              className="w-64 md:w-80 mx-auto mb-8 drop-shadow-2xl"
+            />
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
               RJ Vidros
             </h1>
